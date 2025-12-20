@@ -115,7 +115,7 @@ export default function App() {
           <p className="text-sm text-gray-400">Showing {filterCard.length} cards</p>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 min-h-0">
+        <div className="grid grid-cols-1 grid-cols-2 grid-cols-3 gap-6 min-h-0">
           {filterCard.map(card=>(
             <div key={card.id} className="w-full">
               <Card card={card}/>
